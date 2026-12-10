@@ -1,0 +1,1 @@
+"""Marginalia FastAPI backend package."""
