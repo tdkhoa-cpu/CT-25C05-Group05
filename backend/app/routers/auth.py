@@ -42,7 +42,7 @@ router = APIRouter(prefix="/auth", tags=["auth"])
 def _invalid_credentials_error() -> HTTPException:
     return HTTPException(
         status_code=status.HTTP_401_UNAUTHORIZED,
-        detail="email or password is incorrect",
+        detail="email, password, or role is incorrect",
     )
 
 

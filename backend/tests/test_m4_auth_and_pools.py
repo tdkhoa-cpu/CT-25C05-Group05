@@ -142,7 +142,7 @@ def test_login_role_check_matches_wrong_password_error_and_lockout(tmp_path, mon
     assert wrong_role.status_code == 401
     assert unknown_email.status_code == 401
     assert wrong_role.json() == wrong_pw.json() == unknown_email.json()
-    assert wrong_role.json()["detail"] == "email or password is incorrect"
+    assert wrong_role.json()["detail"] == "email, password, or role is incorrect"
 
     # Case-insensitive role label works for valid login, but student cannot access instructor endpoints
     student_login = client.post(
