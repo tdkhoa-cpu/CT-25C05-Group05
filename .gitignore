@@ -1,0 +1,23 @@
+﻿# Environments & Secrets
+.env
+.env.*
+*.pem
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node / Frontend
+node_modules/
+dist/
+.next/
+
+# Local Databases & OS Files
+*.db
+*.sqlite
+*.sqlite3
+.DS_Store
+Thumbs.db

@@ -1,0 +1,1 @@
+This item is part of a daily practice pool. Follow the requested question type and difficulty. Assess one point from the supplied course slides. Avoid paraphrasing stems already listed. Output only one question using the schema for the requested type.

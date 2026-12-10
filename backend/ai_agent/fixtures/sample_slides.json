@@ -1,0 +1,34 @@
+[
+  {
+    "slide_id": "doc_os_04_p14",
+    "doc_name": "Lecture_04_Virtual_Memory.pdf",
+    "page": 14,
+    "concept": "Virtual Memory and Page Faults",
+    "text": "In demand paging, each page table entry contains a valid-invalid bit. When the bit is set to valid, the associated page is both legal and currently resident in physical memory. When the valid-invalid bit in a page table entry is set to invalid, the Memory Management Unit (MMU) triggers a page fault trap to transfer control to the operating system kernel so the missing page can be loaded from secondary storage.",
+    "file_hash": "a1b2c3d4e5f60718293a4b5c6d7e8f90112233445566778899aabbccddeeff01"
+  },
+  {
+    "slide_id": "doc_os_04_p15",
+    "doc_name": "Lecture_04_Virtual_Memory.pdf",
+    "page": 15,
+    "concept": "Translation Lookaside Buffer (TLB)",
+    "text": "The Translation Lookaside Buffer (TLB) is a high-speed hardware associative cache used by the MMU to accelerate virtual-to-physical address translation. If the virtual page number is found in the TLB (a TLB hit), the frame number is retrieved immediately without accessing the page table in main memory. On a TLB miss, the hardware or kernel must walk the page table and update the TLB.",
+    "file_hash": "f0e1d2c3b4a5968778695a4b3c2d1e0f00112233445566778899aabbccddeeff"
+  },
+  {
+    "slide_id": "doc_os_02_p05",
+    "doc_name": "Lecture_02_Processes.pdf",
+    "page": 5,
+    "concept": "Zombie and Orphan Processes",
+    "text": "When a child process finishes execution via the exit() system call, its entry remains in the process table until the parent process calls wait() to read its exit status; during this interval, the terminated child is called a zombie process. If a parent process terminates before calling wait(), the child becomes an orphan process and is adopted by the init or systemd process to prevent process table leaks.",
+    "file_hash": "1234567890abcdef1234567890abcdef1234567890abcdef1234567890abcdef"
+  },
+  {
+    "slide_id": "doc_os_06_p22",
+    "doc_name": "Lecture_06_Deadlocks.pdf",
+    "page": 22,
+    "concept": "Deadlock Necessary Conditions",
+    "text": "A deadlock situation can arise if and only if four conditions hold simultaneously in a system: (1) Mutual exclusion, where at least one resource must be held in a non-sharable mode; (2) Hold and wait, where a process holds at least one resource while waiting for additional resources; (3) No preemption, where resources cannot be forcibly taken from a process; and (4) Circular wait, forming a closed chain of waiting processes.",
+    "file_hash": "9f8e7d6c5b4a39281726354453627180aabbccddeeff00112233445566778899"
+  }
+]
